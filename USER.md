@@ -1,7 +1,6 @@
 # Welcome to the Group5 wiki!
 # UserManual
 
-[1.pdf](https://github.com/kuribayashi1026/Group5/files/5830724/1.pdf)
 
 ## ゲームの内容（ルール）
 
