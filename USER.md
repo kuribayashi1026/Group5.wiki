@@ -38,7 +38,7 @@
 ![スクリーンショット (117)](https://user-images.githubusercontent.com/72066753/104927946-61e96280-59e5-11eb-8af5-72ce3618e904.png)
 <br>
 http://150.89.233.205:8080/ にアクセスすると上記のページが表示されます.<br>
-「」をクリックしてログインフォームに移動します.<br>
+「指スマをプレイする」をクリックしてログインフォームに移動します.<br>
 ![スクリーンショット (128)](https://user-images.githubusercontent.com/72066753/104927878-5138ec80-59e5-11eb-9990-db02130aa6e0.png)
 <br>
 ログインフォームは上記のように表示されます.<br>
@@ -61,6 +61,14 @@ http://150.89.233.205:8080/ にアクセスすると上記のページが表示�
 ![スクリーンショット (129)](https://user-images.githubusercontent.com/72066753/104927768-2c447980-59e5-11eb-8209-e69832131d07.png)
 <br>
 ログイン後は上記のページに遷移します.
+![スクリーンショット (131)](https://user-images.githubusercontent.com/72066753/104928186-b260c000-59e5-11eb-9d39-fbab5d121f8c.png)
+
+
+![スクリーンショット (132)](https://user-images.githubusercontent.com/72066753/104928344-de7c4100-59e5-11eb-9dcc-05f4530ee878.png)
+
+![スクリーンショット (133)](https://user-images.githubusercontent.com/72066753/104928404-f94eb580-59e5-11eb-8994-062a4eff00f2.png)
+
+![スクリーンショット (134)](https://user-images.githubusercontent.com/72066753/104928499-13889380-59e6-11eb-8763-8f58bd5e8382.png)
 
 
 
