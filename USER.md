@@ -1,5 +1,6 @@
 # Welcome to the Group5 wiki!
 # UserManual
+![aspire_index_02](https://user-images.githubusercontent.com/58676392/104926157-2352a880-59e3-11eb-9d31-66479602d682.jpg)
 
 
 ## ゲームの内容（ルール）
