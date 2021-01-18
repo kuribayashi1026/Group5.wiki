@@ -70,5 +70,11 @@ http://150.89.233.205:8080/ にアクセスすると上記のページが表示�
 
 ![スクリーンショット (134)](https://user-images.githubusercontent.com/72066753/104928499-13889380-59e6-11eb-8763-8f58bd5e8382.png)
 
+![スクリーンショット (135)](https://user-images.githubusercontent.com/72066753/104928673-43379b80-59e6-11eb-956c-e4f8816ca67f.png)
+
+![スクリーンショット (136)](https://user-images.githubusercontent.com/72066753/104928778-682c0e80-59e6-11eb-96b7-1dfa6956277d.png)
+
+![スクリーンショット (137)](https://user-images.githubusercontent.com/72066753/104928877-87c33700-59e6-11eb-9a29-d6016700ac2d.png)
+![スクリーンショット (138)](https://user-images.githubusercontent.com/72066753/104928959-a6293280-59e6-11eb-9197-0810d96324de.png)
 
 
