@@ -60,21 +60,27 @@ http://150.89.233.205:8080/ にアクセスすると上記のページが表示�
 ### ホーム画面
 ![スクリーンショット (129)](https://user-images.githubusercontent.com/72066753/104927768-2c447980-59e5-11eb-8209-e69832131d07.png)
 <br>
-ログイン後は上記のページに遷移します.
-![スクリーンショット (131)](https://user-images.githubusercontent.com/72066753/104928186-b260c000-59e5-11eb-9d39-fbab5d121f8c.png)
-
+ログイン後は上記のページに遷移します.<br>
+メンバが2人以上入り次第「start」が表示されるので押す.<br>
 
 ![スクリーンショット (132)](https://user-images.githubusercontent.com/72066753/104928344-de7c4100-59e5-11eb-9dcc-05f4530ee878.png)
-
+ログインした順に親になる.<br>
+親は全員があげた指の数の合計を当てるチャンスを持った人です.<br>
+指定された数字の範囲で選択し「決定」を押す.<br>
 ![スクリーンショット (133)](https://user-images.githubusercontent.com/72066753/104928404-f94eb580-59e5-11eb-8994-062a4eff00f2.png)
-
+するとページが上記に遷移する.<br>
+ここで自分の上げる指の数を選ぶ.<br>
 ![スクリーンショット (134)](https://user-images.githubusercontent.com/72066753/104928499-13889380-59e6-11eb-8763-8f58bd5e8382.png)
-
+親以外の子は上記画面で自分の上げる指の数を選択する.<br>
 ![スクリーンショット (135)](https://user-images.githubusercontent.com/72066753/104928673-43379b80-59e6-11eb-956c-e4f8816ca67f.png)
-
+全員が選択すると画面が遷移し上記画面になります.<br>
+当たっていた場合は手が減る.<br>
+確認を終えたら「次へ」を押す.<br>
 ![スクリーンショット (136)](https://user-images.githubusercontent.com/72066753/104928778-682c0e80-59e6-11eb-96b7-1dfa6956277d.png)
-
+そうすると親が変わりこの画面になる.<br>
+これを誰か一人の手がなくなるまで続ける.<br>
 ![スクリーンショット (137)](https://user-images.githubusercontent.com/72066753/104928877-87c33700-59e6-11eb-9a29-d6016700ac2d.png)
 ![スクリーンショット (138)](https://user-images.githubusercontent.com/72066753/104928959-a6293280-59e6-11eb-9197-0810d96324de.png)
+誰かの手がなくなるとリザルトである上記画面が表示される.<br>
 
 
