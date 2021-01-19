@@ -71,7 +71,7 @@ BUILD SUCCESSFUL in 2s
 
 下記ファイルを確認し,大文字になっていない場合は mv コマンドを用いて,名前を修正してください.
 
- ○ [Group5/src/main/java/group5/number_hit/controller/YubisumaController.java]
+ ○ _Group5/src/main/java/group5/number_hit/controller/YubisumaController.java_
 
  × [Group5/src/main/java/group5/number_hit/controller/yubisumaController.java]
 
