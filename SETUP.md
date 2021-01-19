@@ -50,8 +50,8 @@
 
 `sh gradlew`
 
-実行後,以下のように表示されているか確認して下さい.
-(*問題が発生した場合は下記参照)
+実行後,以下のように表示されているか確認して下さい.<br>
+(問題が発生した場合は下記参照)
 
 `---(前略)---
 BUILD SUCCESSFUL in 2s
@@ -73,7 +73,7 @@ BUILD SUCCESSFUL in 2s
 
  ○ _Group5/src/main/java/group5/number_hit/controller/YubisumaController.java_
 
- × [Group5/src/main/java/group5/number_hit/controller/yubisumaController.java]
+ × _Group5/src/main/java/group5/number_hit/controller/yubisumaController.java_
 
 
 
